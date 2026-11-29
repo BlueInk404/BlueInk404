@@ -11,7 +11,7 @@
 * **[Campus Shortest-Path & Meeting Point Navigator](https://github.com)** | *C++17, Dijkstra's Algorithm, OpenStreetMap JSON*  
   Calculates optimal walking routes and central meeting locations across 60 campus buildings using a custom weighted graph and min-heap priority queue.
 
-* **[Shortest-Path Word Ladder Game & BFS Solver](https://github.com)** | *C, Breadth-First Search, Dynamic Memory*  
+* **[Shortest-Path Word Ladder Game & BFS Solver](https://github.com/BlueInk404/word-LadderGame-Project)** | *C, Breadth-First Search, Dynamic Memory*  
   An interactive word-transformation puzzle featuring a dynamic "EVIL Mode" and an automated BFS solver that finds the shortest valid dictionary path in minimum steps.
 
 <!--
