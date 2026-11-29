@@ -8,7 +8,7 @@
 
   ## Featured Projects 🚀
 
-* **[Campus Shortest-Path & Meeting Point Navigator](https://github.com)** | *C++17, Dijkstra's Algorithm, OpenStreetMap JSON*  
+* **[Campus Shortest-Path & Meeting Point Navigator](https://github.com/BlueInk404/UIC-OpenStreetsMaps-Project)** | *C++17, Dijkstra's Algorithm, OpenStreetMap JSON*  
   Calculates optimal walking routes and central meeting locations across 60 campus buildings using a custom weighted graph and min-heap priority queue.
 
 * **[Shortest-Path Word Ladder Game & BFS Solver](https://github.com/BlueInk404/word-LadderGame-Project)** | *C, Breadth-First Search, Dynamic Memory*  
